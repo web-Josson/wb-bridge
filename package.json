@@ -3,7 +3,7 @@
   "displayName": "WB Bridge",
   "description": "把已登录的 WorkBuddy 桌面版模型接入 DSH NEXT。凭据路径动态发现、跨内核版本兼容、Electron 路径失效自动回退，WorkBuddy 升级后仍可持续使用。",
   "version": "1.0.0",
-  "author": "Chen Peidong",
+  "author": "web-Josson",
   "credits": "Based on the open-source project @venshell/dsh-workbuddy-connect.",
   "keywords": [
     "dsh-plugin",
